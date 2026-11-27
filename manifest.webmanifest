@@ -1,0 +1,19 @@
+{
+  "id": "pixelprotech-institution-v1",
+  "name": "PixelProTech Institution",
+  "short_name": "PPT Institution",
+  "description": "AI-assisted learning institution by PixelProTech Solutions: lessons, honest tests, an AI educator and verifiable certificates.",
+  "start_url": "./index.html#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07070A",
+  "theme_color": "#07070A",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

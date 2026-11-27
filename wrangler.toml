@@ -1,0 +1,16 @@
+name = "pixelprotech-institution"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pixelprotech-institution"
+database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+
+[vars]
+# Your GitHub Pages address, e.g. https://pixelprotech-za.github.io  (comma-separate several; no trailing slash)
+ALLOWED_ORIGIN = "https://YOURNAME.github.io"
+# The email that becomes administrator when it registers
+ADMIN_EMAIL = "pixelprotechsolutions@proton.me"
+# Any OpenRouter model id. Cheap and capable is fine for teaching.
+OPENROUTER_MODEL = "openai/gpt-4o-mini"
